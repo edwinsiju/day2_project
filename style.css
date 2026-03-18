@@ -1,0 +1,71 @@
+body{
+    background-color:rgb(219, 219, 219);
+    font-size: large;
+    text-decoration: none;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.accordion-collapse
+{
+
+font-size: 25px;
+}
+.accordion-body{
+    background-image: url("edwin.jpg");
+}
+.card{
+    align-items: center;
+    width: 500px;
+    
+}
+.carousel-item{
+height:500px;
+}
+.carousel-item img{
+width:90px ;
+object-fit: cover;
+}
+.about-page{
+padding:80px 10%;
+text-align:center;
+font-size: 26px;
+}
+.col{
+padding:20px;
+width:250px;
+border-radius: 10px;
+}
+.p-2 {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 20px;
+    text-align: center;
+    text-decoration: none;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: green;
+}
+.text-center{
+    color: black;
+    justify-content: center;
+    background-color: rgb(241, 213, 213);
+}
+header {
+  background-color: #f4f4f4;
+  padding: 10px;
+  text-align: left;
+  background-size: 100px;
+}
+
+.back-btn {
+  text-decoration: none;
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+
